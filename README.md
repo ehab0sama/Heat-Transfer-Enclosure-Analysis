@@ -4,9 +4,9 @@
 This project involves a detailed study of heat transfer mechanisms within a closed enclosure featuring localized heating. The primary focus was on analyzing conduction and understanding temperature distribution across various system components.
 
 ## Engineering & Analysis Tasks
-- [cite_start]**Conduction Analysis:** Evaluated the heat transfer process from a heated metal surface to the surrounding enclosure walls[cite: 44].
-- [cite_start]**Thermal Distribution:** Analyzed and mapped temperature distribution and heat flow paths within the system[cite: 45].
-- [cite_start]**Experimental Modeling:** Studied heat transfer characteristics through closed enclosures with specific localized heat sources[cite: 42].
+- **Conduction Analysis:** Evaluated the heat transfer process from a heated metal surface to the surrounding enclosure walls.
+- **Thermal Distribution:** Analyzed and mapped temperature distribution and heat flow paths within the system.
+- **Experimental Modeling:** Studied heat transfer characteristics through closed enclosures with specific localized heat sources.
 
 ## Repository Structure
 - **`/Documentation`**: Technical reports and findings from the thermal analysis.
